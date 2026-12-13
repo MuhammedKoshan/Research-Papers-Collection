@@ -3,6 +3,7 @@
 Bu dosya, **Elsevier** ve **Springer Nature** tarafından yayımlanmış, dijital ikiz (DT) ile pekiştirmeli öğrenmeyi (RL / derin pekiştirmeli öğrenme, DRL) birlikte ele alan hakemli dergi makalelerini derler. Her makale için künye, DOI, erişim durumu, çalışılan problem, kullanılan yöntem ve önemli bulgular verilmiştir.
 
 > **Hazırlanma tarihi:** 13 Aralık 2026
+> 
 > **Kapsam:** 2021–2026 arası, 23 makale özetli + 3 makale yalnızca künye ile (toplam 26)
 
 ---
@@ -144,7 +145,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### E7. Reinforcement Twinning: From digital twins to model-based reinforcement learning
 - **Yazarlar:** Lorenzo Schena, Pedro A. Marques, Romain Poletti, Samuel Ahizi, Jan Van den Berghe, Miguel A. Mendez
 - **Dergi:** Journal of Computational Science, 82, 102421 (2024) — Elsevier
-- **DOI:** [10.1016/j.jocs.2024.102421](https://doi.org/10.1016/j.jocs.2024.102421) · Erişim: açık sürüm var ([arXiv:2311.03628](https://arxiv.org/abs/2311.03628)) · **PDF bu repoda zaten var:** `Digital Twins to Model-Based RL (Reinforcement Twinning).pdf`
+- **DOI:** [10.1016/j.jocs.2024.102421](https://doi.org/10.1016/j.jocs.2024.102421) · Erişim: açık sürüm var ([arXiv:2311.03628](https://arxiv.org/abs/2311.03628))
 - **Problem:** Bir mühendislik sisteminin dijital ikizini ve kontrol ajanını aynı anda eğitmek.
 - **Yöntem:** İkiz, adjoint tabanlı veri asimilasyonu ve sistem tanımlama ile eğitiliyor. Kontrol ajanı iki ayrı yoldan gelişiyor: model tabanlı optimal kontrol ve model-free RL. İkiz bu iki yolun karşılaştırıldığı bir "oyun alanı" işlevi görüyor; en iyi politika gerçek sisteme uygulanıyor. Çerçevenin adı Reinforcement Twinning (RT).
 - **Önemli bulgular:** Adjoint tabanlı ikiz eğitiminin örnek verimliliği (sample efficiency) yüksek. Yöntem üç farklı mühendislik sisteminde test edilmiş (bunlardan biri kriyojenik depolama tankları).
@@ -152,7 +153,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### E8. Optimal energy management in smart energy systems: A deep reinforcement learning approach and a digital twin case-study
 - **Yazarlar:** Dhekra Bousnina, Gilles Guerassimoff
 - **Dergi:** Smart Energy, 16, 100163 (2024) — Elsevier
-- **DOI:** [10.1016/j.segy.2024.100163](https://doi.org/10.1016/j.segy.2024.100163) · Erişim: **açık erişim**
+- **DOI:** [10.1016/j.segy.2024.100163](https://doi.org/10.1016/j.segy.2024.100163) · Erişim: **açık erişim** (CC BY-NC-ND) · **PDF repoda:** `1-s2.0-S2666955224000339-main.pdf`
 - **Problem:** Isıtma, soğutma, elektrik depolama ve bölgesel ısıtma-soğutma sistemlerinin birlikte yönetimi.
 - **Yöntem:** Fransız demonstrasyon projesi Meridia Smart Energy için geliştirilmiş Modelica tabanlı dijital ikizde actor-critic DRL ajanı eğitilmiş ve kural tabanlı yaklaşımla karşılaştırılmış.
 - **Önemli bulgular:** Yıllık maliyette **en az %5** düşüş sağlanmış. Eğitilmiş ajan, her kararda yeniden hesaplama gerektiren klasik optimizasyona göre neredeyse gerçek zamanlı karar verebiliyor.
@@ -160,7 +161,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### E9. Reinforcement learning based trustworthy recommendation model for digital twin-driven decision-support in manufacturing systems
 - **Yazarlar:** Flávia Pires, Paulo Leitão, António Paulo Moreira, Bilal Ahmad
 - **Dergi:** Computers in Industry, 148, 103884 (2023) — Elsevier
-- **DOI:** [10.1016/j.compind.2023.103884](https://doi.org/10.1016/j.compind.2023.103884) · Erişim: **açık erişim**
+- **DOI:** [10.1016/j.compind.2023.103884](https://doi.org/10.1016/j.compind.2023.103884) · Erişim: **açık erişim** (CC BY) · **PDF repoda:** `1-s2.0-S0166361523000349-main.pdf`
 - **Problem:** Dijital ikizle "what-if" analizinde her senaryoyu tek tek simüle etmek zaman ve hesaplama açısından pahalı.
 - **Yöntem:** Güven ve benzerlik ölçülerini RL ile birleştiren bir öneri modeli, dijital ikiz tabanlı karar destek sistemine entegre edilmiş.
 - **Önemli bulgular:** Batarya paketi montaj hattı vaka çalışmasında, kullanıcı puanı tahmininde mevcut öneri yöntemlerinden daha doğru sonuç vermiş. İyileşme özellikle soğuk başlangıç (cold-start) ve veri seyrekliği durumlarında belirgin.
@@ -193,7 +194,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### S1. Railway infrastructure maintenance efficiency improvement using deep reinforcement learning integrated with digital twin based on track geometry and component defects
 - **Yazarlar:** Jessada Sresakoolchai, Sakdirat Kaewunruen
 - **Dergi:** Scientific Reports, 13, 2439 (2023) — Springer Nature
-- **DOI:** [10.1038/s41598-023-29526-8](https://doi.org/10.1038/s41598-023-29526-8) · Erişim: **açık erişim**
+- **DOI:** [10.1038/s41598-023-29526-8](https://doi.org/10.1038/s41598-023-29526-8) · Erişim: **açık erişim** (CC BY) · **PDF repoda:** `s41598-023-29526-8.pdf`
 - **Problem:** Demiryolu bakımının düzeltici ve önleyici yaklaşımlardan kestirimci (predictive) bakıma taşınması.
 - **Yöntem:** A2C (Advantage Actor-Critic) ve dijital ikiz. Model, 30 km hat üzerinde dört yıllık gerçek saha verisiyle geliştirilmiş: hat geometrisi parametreleri, bileşen kusurları ve bakım faaliyetleri. Ödül, bakım maliyeti ve oluşan kusurlara göre hesaplanıyor. Modelde yedi bağımsız eylem var.
 - **Önemli bulgular:** Bakım faaliyetleri **%21**, oluşan kusurlar **%68** azaldı. Yazarlara göre A2C, DQN gibi geleneksel tekniklerden daha hızlı ve daha iyi sonuç veriyor.
@@ -209,7 +210,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### S3. Real-time scheduling of power grid digital twin tasks in cloud via deep reinforcement learning
 - **Yazarlar:** Daokun Qi, Xiaojuan Xi, Yake Tang, Yuesong Zheng, Zhengwei Guo
 - **Dergi:** Journal of Cloud Computing, 13, 121 (2024) — Springer (SpringerOpen)
-- **DOI:** [10.1186/s13677-024-00683-z](https://doi.org/10.1186/s13677-024-00683-z) · Erişim: **açık erişim**
+- **DOI:** [10.1186/s13677-024-00683-z](https://doi.org/10.1186/s13677-024-00683-z) · Erişim: **açık erişim** (CC BY) · **PDF repoda:** `s13677-024-00683-z.pdf`
 - **Problem:** Büyüyen güç şebekesi ve dijital ikiz sisteminin ürettiği büyük veriyi işleyecek hesaplama görevlerinin buluta dağıtılması.
 - **Yöntem:** GD-DRL: görevleri farklı hesaplama düğümlerine gerçek zamanlı atayan, işlem süresi ve maliyeti optimize eden DRL ajanı.
 - **Önemli bulgular:** DQN dahil mevcut gerçek zamanlı çizelgeleme yöntemlerine göre yanıt süresi ve maliyet düşük, başarı oranı yüksek.
@@ -217,7 +218,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### S4. Digital Twin and Deep Reinforcement Learning-Driven Robotic Automation System for Confined Workspaces: A Nozzle Dam Replacement Case Study in Nuclear Power Plants
 - **Yazarlar:** Su-Young Park, Cheonghwa Lee, Suhwan Jeong, Junghyuk Lee, Dohyeon Kim, Youhyun Jang, Woojin Seol, Hyungjung Kim, Sung-Hoon Ahn
 - **Dergi:** International Journal of Precision Engineering and Manufacturing-Green Technology, 11, 939–962 (2024) — Springer
-- **DOI:** [10.1007/s40684-023-00593-6](https://doi.org/10.1007/s40684-023-00593-6) · Erişim: **açık erişim**
+- **DOI:** [10.1007/s40684-023-00593-6](https://doi.org/10.1007/s40684-023-00593-6) · Erişim: **açık erişim** (CC BY) · **PDF repoda:** `s40684-023-00593-6.pdf`
 - **Problem:** Nükleer santrallerde dar ve tehlikeli alanlarda yapılan nozzle dam değişimi görevinin robotla otomasyonu.
 - **Yöntem:** Test düzeneğinin yüksek doğruluklu dijital ikizi; derin poz tahmini ve ICP algoritmasını birleştiren görsel algı; ters erişilebilirlik haritası ve ağırlık merkezi ara nokta stratejisiyle PPO; otonom mobil manipülatör.
 - **Önemli bulgular:** Dijital ikizde **%92,0** başarı oranı. Gerçek test düzeneğinde poz tahmini, navigasyon, kavrama ve çarpışmasız hareket başarıyla gerçekleştirilmiş.
@@ -225,7 +226,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### S5. Digital twin syncing for autonomous surface vessels using reinforcement learning and nonlinear model predictive control
 - **Yazarlar:** Henrik Stokland Berg, Daniel Menges, Trym Tengesdal, Adil Rasheed
 - **Dergi:** Scientific Reports, 15, 9344 (2025) — Springer Nature
-- **DOI:** [10.1038/s41598-025-93635-9](https://doi.org/10.1038/s41598-025-93635-9) · Erişim: **açık erişim**
+- **DOI:** [10.1038/s41598-025-93635-9](https://doi.org/10.1038/s41598-025-93635-9) · Erişim: **açık erişim** (CC BY) · **PDF repoda:** `s41598-025-93635-9.pdf`
 - **Problem:** Otonom deniz araçlarının kontrolünde model belirsizlikleri ve değişen parametreler. Dijital ikizin fiziksel gemiyle senkron kalması gerekiyor.
 - **Yöntem:** DRL, doğrusal olmayan model öngörülü kontrolün (NMPC) parametrelerini ayarlıyor ve bilinmeyen model parametrelerini gerçek zamanlı tanımlıyor.
 - **Önemli bulgular:** Kapsamlı simülasyonlar, yaklaşımın güvenliği, verimliliği ve güvenilirliği artırdığını gösteriyor. Ajanlar riskli ortamlara girmeden ikiz içinde eğitilebiliyor.
@@ -257,7 +258,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### S9. Digital twin based DDPG reinforcement learning for sum-rate maximization of AI-UAV communications
 - **Yazarlar:** Jeongyoon Lee, Taeje Park, Wonjin Sung
 - **Dergi:** EURASIP Journal on Wireless Communications and Networking, 2024, 57 (2024) — Springer (SpringerOpen)
-- **DOI:** [10.1186/s13638-024-02386-0](https://doi.org/10.1186/s13638-024-02386-0) · Erişim: **açık erişim** · **PDF bu repoda zaten var:** `DT-DDPG for UAV Sum-Rate Maximization.pdf`
+- **DOI:** [10.1186/s13638-024-02386-0](https://doi.org/10.1186/s13638-024-02386-0) · Erişim: **açık erişim**
 - **Problem:** Hava baz istasyonu olarak kullanılan İHA'ların hareketliliği nedeniyle kanalın sürekli değişmesi.
 - **Yöntem:** Bina ve arazi bilgisini içeren ışın izleme (ray-tracing) kanal modelleriyle hedef bölgenin dijital ikizi. İHA konumu DDPG ile optimize ediliyor.
 - **Önemli bulgular:** Algoritmanın yörünge öğrenme yeteneği gösterilmiş. Yer baz istasyonlarına göre gölge alanı azalmış ve performans artmış.
@@ -265,7 +266,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### S10. Reinforcement learning and digital twin-driven optimization of production scheduling with the digital model playground
 - **Yazarlar:** Arne Seipolt, Ralf Buschermöhle, Vladislav Haag, Wilhelm Hasselbring, Maximilian Höfinghoff, Marcel Schumacher, Henrik Wilbers
 - **Dergi:** Discover Internet of Things, 4, 34 (2024) — Springer
-- **DOI:** [10.1007/s43926-024-00087-0](https://doi.org/10.1007/s43926-024-00087-0) · Erişim: **açık erişim**
+- **DOI:** [10.1007/s43926-024-00087-0](https://doi.org/10.1007/s43926-024-00087-0) · Erişim: **açık erişim** (CC BY) · **PDF repoda:** `s43926-024-00087-0.pdf`
 - **Problem:** Dijital ikizleri RL ile optimize etmek için RL ile entegre edilebilen bir simülasyon ortamına ihtiyaç var.
 - **Yöntem:** Açık kaynaklı Digital Model Playground (DMPG): ayrık olay simülasyonu ile RL'yi birleştiren çerçeve.
 - **Önemli bulgular:** DMPG, simülasyon hızında ticari ayrık olay simülasyonu yazılımlarıyla karşılaştırılabilir düzeyde. Yüksek performanslı kümeye dağıtılabiliyor ve Unreal ile 2D/3D görselleştirme destekliyor.
@@ -273,7 +274,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### S11. Optimizing operations of flexible assembly systems: demonstration of a digital twin concept with optimized planning and control, sensors and visualization
 - **Yazarlar:** Thomas Sobottka, Christoph Halbwidl, Alexander Gaal, Matthias Nausch, Benedikt Fuchs, Philipp Hold, Leonhard Czarnetzki
 - **Dergi:** Journal of Intelligent Manufacturing, 36, 5375–5395 (2024) — Springer
-- **DOI:** [10.1007/s10845-024-02537-6](https://doi.org/10.1007/s10845-024-02537-6) · Erişim: **açık erişim**
+- **DOI:** [10.1007/s10845-024-02537-6](https://doi.org/10.1007/s10845-024-02537-6) · Erişim: **açık erişim** (CC BY) · **PDF repoda:** `s10845-024-02537-6.pdf`
 - **Problem:** Esnek üretim ve montaj sistemlerinin karmaşıklığı nedeniyle optimal planlanıp kontrol edilmesinin zorluğu.
 - **Yöntem:** Dört modüllü dijital ikiz: (1) RL ve genetik algoritma ile modül yapılandırması ve iş rotalaması optimizasyonu, (2) fiziksel ve sanal sistem senkronizasyonu, (3) sensör modülü, (4) atölye personeli için görselleştirme. Öğrenme fabrikasında gösterim.
 - **Önemli bulgular:** Bileşenlerin dijital ikiz içinde başarıyla birlikte çalıştığı gösterilmiş. Tam ölçekli endüstriyel uygulamaya geçiş için gereken teknoloji olgunluğu ve gelecek çalışmalar tartışılmış.
@@ -326,4 +327,4 @@ Aşağıdaki makalelerin künyesi Crossref'ten doğrulandı. Ancak özetlerine g
 
 ---
 
-*Not: Telif hakkı nedeniyle abonelikli makalelerin PDF'leri bu repoya eklenmemiştir. Açık erişimli makaleler DOI bağlantısından ücretsiz indirilebilir.*
+*Not: Açık lisanslı (CC BY / CC BY-NC-ND) 8 makalenin PDF'i repoya eklenmiştir; ilgili kartlarda "PDF repoda" olarak işaretlidir. Lisansları Crossref kayıtlarından kontrol edilmiştir. Abonelikli makalelerin PDF'leri telif hakkı nedeniyle eklenmemiştir; DOI bağlantılarından erişilebilir.*
