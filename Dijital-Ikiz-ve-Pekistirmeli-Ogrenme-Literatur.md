@@ -105,7 +105,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### E2. A robot arm digital twin utilising reinforcement learning
 - **Yazarlar:** Marius Matulis, Carlo Harvey
 - **Dergi:** Computers & Graphics, 95, 106–114 (2021) — Elsevier
-- **DOI:** [10.1016/j.cag.2021.01.011](https://doi.org/10.1016/j.cag.2021.01.011) · Erişim: yazar kabul sürümü açık ([MMU e-space](https://e-space.mmu.ac.uk/638591))
+- **DOI:** [10.1016/j.cag.2021.01.011](https://doi.org/10.1016/j.cag.2021.01.011) · Erişim: yazar kabul sürümü açık ([MMU e-space](https://e-space.mmu.ac.uk/638591), CC BY-NC-ND) · **PDF repoda (yazar kabul sürümü):** `CAG_RL_accepted_version (1).pdf`
 - **Problem:** Yapay zekâ destekli robot kolunun güvenli biçimde eğitilmesi.
 - **Yöntem:** Unity oyun motorunda sanal robot kolu ile fiziksel robot kolu birbirine bağlanmış. Ajan RL ile sanal ortamda eğitilmiş ve öğrenilen davranış fiziksel ikize aktarılmış.
 - **Önemli bulgular:** Sanal ortamda öğrenilen davranışın fiziksel robota nasıl aktarılacağına dair bir vaka çalışması ve yaklaşım sunuyor. İkizin iki yarısı arasındaki bağlantıları gösteriyor.
@@ -169,7 +169,7 @@ Taranan çalışmalarda dijital ikizin RL için üç temel rolü öne çıkıyor
 #### E10. Reinforcement Learning from Simulation to Real World Autonomous Driving using Digital Twin
 - **Yazarlar:** Kevin L. Voogd, Jean Pierre Allamaa, Javier Alonso-Mora, Tong Duy Son
 - **Dergi:** IFAC-PapersOnLine, 56, 1510–1515 (2023) — Elsevier
-- **DOI:** [10.1016/j.ifacol.2023.10.1846](https://doi.org/10.1016/j.ifacol.2023.10.1846) · Erişim: **açık erişim** (CC BY-NC-ND)
+- **DOI:** [10.1016/j.ifacol.2023.10.1846](https://doi.org/10.1016/j.ifacol.2023.10.1846) · Erişim: **açık erişim** (CC BY-NC-ND) · **PDF repoda:** `1-s2.0-S2405896323022553-main (2).pdf`
 - **Problem:** Simülasyonda eğitilen RL kontrolcüsünün gerçek araçta performans kaybı yaşaması (sim2real).
 - **Yöntem:** Dijital ikiz destekli transfer öğrenme. Model → donanım → araç döngüde testi → test pisti aşamalarıyla ilerleniyor; domain randomization ve domain adaptation ile sanal ve gerçek veri kademeli olarak birleştiriliyor.
 - **Önemli bulgular:** Elektrikli otonom araçta yol takibi için geliştirilen RL direksiyon kontrolcüsü, gerçek araçta ilk denemeden itibaren tatmin edici ve güvenli performans göstermiş.
@@ -327,4 +327,4 @@ Aşağıdaki makalelerin künyesi Crossref'ten doğrulandı. Ancak özetlerine g
 
 ---
 
-*Not: Açık lisanslı (CC BY / CC BY-NC-ND) 8 makalenin PDF'i repoya eklenmiştir; ilgili kartlarda "PDF repoda" olarak işaretlidir. Lisansları Crossref kayıtlarından kontrol edilmiştir. Abonelikli makalelerin PDF'leri telif hakkı nedeniyle eklenmemiştir; DOI bağlantılarından erişilebilir.*
+*Not: Açık lisanslı (CC BY / CC BY-NC-ND) 10 makalenin PDF'i repoya eklenmiştir; ilgili kartlarda "PDF repoda" olarak işaretlidir. Lisansları Crossref kayıtlarından kontrol edilmiştir. Abonelikli makalelerin PDF'leri telif hakkı nedeniyle eklenmemiştir; DOI bağlantılarından erişilebilir.*
